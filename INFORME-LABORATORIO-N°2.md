@@ -1,0 +1,14 @@
+# INFORME LABORATORIO N°2
+## Explicación de elementos utilizados en el laboratorio
+### PROTOBOARD
+La protoboard es una placa de pruebas en la cual se pueden insertar circuitos electrónicos, cables, actuadores, sensores, etc. con los cuales se arman circuitos sin la necesidad de soldar cada una de sus partes. Las protoboards tienen orificios conectados entre si por medio de pequeñas placas metálicas, en una primera parte las láminas se conectan verticalmente, donde se encuentran el positivo y negativo, luego las placas metálicas se encuentran posicionadas horizontalmente, en la cual es posible conectar todos los artefactos electrónicos disponibles.
+
+### Luces Led 
+Técnicamente la palabra LED proviene de las siglas en inglés _light emitting diode_ lo que significa diodo emisor de luz, también conocido como diodo luminoso, su configuración y función consiste básicamente en un material semiconductor que es capaz de emitir una radiación electromagnética en forma de luz. 
+
+### Potencia de un led 
+Todos los leds tienen una característica muy especial, la cual es la potencia suministrada necesaria para poder encenderlo. Principalmente, el voltaje necesario para encenderlo depende del fabricante y de los materiales utilizados, sin embargo, habitualmente pueden distinguirse dos grupos: de 1.8 [V] - 2.1 [V] y de 3 [V] - 3.8 [V]. En el primer grupo están los led de colores rojos, amarillos y naranjas. En el segundo grupo se encuentran los led de colores blancos, azules y violetas. Para no quemar el led, es estrictamente necesario la utilización de una resistencia eléctrica que impida medianamente el paso de la corriente, para determinar el valor ideal de ésta resistencia para cada uno de los leds, se calcula mediante la ley de OHM (V=I*R).
+
+## METODOLOGIA EXPERIMENTAL 
+Primeramente se comienza el laboratorio analizando los instrumentos y artefactos electrónicos que se cuentan para la realización de ésta experiencia. Dentro de los cuales se encuentra una placa de Arduino, cables, luces led, servomotores y un potenciomentro, además, del computador portátil personal y la aplicación de Arduino.
+Posteriormente, se realiza un primer circuito el cual consta de encender una luz led, conectada a una fuente de poder de 5[V] y una resistencia eléctrica. Por medio del programa Arduino se utiliza un primer código de programación (Blink) el cual consiste en encender y apagar el led con un tiempo periódicamente con un tiempo controlado por el usuario. Finalmente, se ejecuta un código realizado por los alumnos (Ciclo for), el cual consiste en apagar o encender el led variando la frecuencia o rapidez con la cual éste lo hace.  
